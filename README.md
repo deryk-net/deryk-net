@@ -1,5 +1,4 @@
-# deryk-net
-Hi,Im Derrick
+# Derrick Ontweka Nyabuto
 ## About Me
 
 Hi! I'm a Third-Year Information Technology student passionate about software development, problem-solving, and building practical solutions through code.
